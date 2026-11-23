@@ -1,0 +1,45 @@
+# Builds, compiler outputs and editor caches
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+CTestTestfile.cmake
+cmake_install.cmake
+compile_commands.json
+Testing/
+.metadata/
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+*.o
+*.obj
+*.a
+*.so
+*.elf
+*.hex
+*.map
+*.log
+.DS_Store
+Thumbs.db
+
+# Local runs and machine-specific configuration
+/Debug_Records/
+outputs/
+records/
+recordings/
+dataset_capture/
+tmp/
+.env
+.env.*
+*.local.json
+*.pem
+*.key
+
+# ADS build output
+/LowerComputer_TC264/Debug/
+/LowerComputer_TC264/Release/
+
+# Prebuilt libraries supplied with the reference models
+!/官方开源工程/res/models/**/*.so

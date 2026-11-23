@@ -1,0 +1,14 @@
+parking_sign
+straight_sign
+stop_sign
+construction_sign
+keep_left_sign
+keep_right_sign
+speed_limit_sign
+speed_limit_end_sign
+cone
+pedestrian
+gate_closed
+gate_open
+gate_partial
+crosswalk

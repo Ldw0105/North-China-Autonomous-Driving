@@ -1,0 +1,622 @@
+{
+  "source_run": "straight-parking-20261018-221737-5629",
+  "scope": "Recorded inference batches only; controller replay assumes road and tracking are valid. It does not predict the changed physical trajectory.",
+  "expected_entry_sequence": 25,
+  "batches": [
+    {
+      "time_s": 0.591711153,
+      "sequence": 1,
+      "detection_age_ms": 226,
+      "objects": [
+        {
+          "bottom_y": 96,
+          "height": 43,
+          "label": "straight_sign",
+          "score": 0.8982473015785217,
+          "type": 1,
+          "width": 46,
+          "x": 217,
+          "y": 53
+        },
+        {
+          "bottom_y": 30,
+          "height": 20,
+          "label": "straight_sign",
+          "score": 0.8432300090789795,
+          "type": 1,
+          "width": 17,
+          "x": 59,
+          "y": 10
+        },
+        {
+          "bottom_y": 124,
+          "height": 24,
+          "label": "crosswalk",
+          "score": 0.8330591917037964,
+          "type": 13,
+          "width": 133,
+          "x": 74,
+          "y": 100
+        }
+      ]
+    },
+    {
+      "time_s": 0.791765373,
+      "sequence": 2,
+      "detection_age_ms": 236,
+      "objects": [
+        {
+          "bottom_y": 96,
+          "height": 43,
+          "label": "straight_sign",
+          "score": 0.885092556476593,
+          "type": 1,
+          "width": 45,
+          "x": 217,
+          "y": 53
+        },
+        {
+          "bottom_y": 30,
+          "height": 20,
+          "label": "straight_sign",
+          "score": 0.8547224998474121,
+          "type": 1,
+          "width": 17,
+          "x": 59,
+          "y": 10
+        },
+        {
+          "bottom_y": 124,
+          "height": 24,
+          "label": "crosswalk",
+          "score": 0.8386551141738892,
+          "type": 13,
+          "width": 133,
+          "x": 74,
+          "y": 100
+        }
+      ]
+    },
+    {
+      "time_s": 0.956067604,
+      "sequence": 3,
+      "detection_age_ms": 200,
+      "objects": [
+        {
+          "bottom_y": 97,
+          "height": 44,
+          "label": "straight_sign",
+          "score": 0.8887089490890503,
+          "type": 1,
+          "width": 45,
+          "x": 217,
+          "y": 53
+        },
+        {
+          "bottom_y": 30,
+          "height": 20,
+          "label": "straight_sign",
+          "score": 0.8390775918960571,
+          "type": 1,
+          "width": 17,
+          "x": 59,
+          "y": 10
+        },
+        {
+          "bottom_y": 124,
+          "height": 24,
+          "label": "crosswalk",
+          "score": 0.8482122421264648,
+          "type": 13,
+          "width": 134,
+          "x": 74,
+          "y": 100
+        }
+      ]
+    },
+    {
+      "time_s": 1.131171555,
+      "sequence": 4,
+      "detection_age_ms": 240,
+      "objects": [
+        {
+          "bottom_y": 98,
+          "height": 45,
+          "label": "straight_sign",
+          "score": 0.933867335319519,
+          "type": 1,
+          "width": 47,
+          "x": 218,
+          "y": 53
+        },
+        {
+          "bottom_y": 30,
+          "height": 20,
+          "label": "straight_sign",
+          "score": 0.8297848701477051,
+          "type": 1,
+          "width": 16,
+          "x": 60,
+          "y": 10
+        },
+        {
+          "bottom_y": 126,
+          "height": 26,
+          "label": "crosswalk",
+          "score": 0.8615109920501709,
+          "type": 13,
+          "width": 136,
+          "x": 74,
+          "y": 100
+        }
+      ]
+    },
+    {
+      "time_s": 1.324016461,
+      "sequence": 5,
+      "detection_age_ms": 261,
+      "objects": [
+        {
+          "bottom_y": 100,
+          "height": 44,
+          "label": "straight_sign",
+          "score": 0.9247786998748779,
+          "type": 1,
+          "width": 47,
+          "x": 224,
+          "y": 56
+        },
+        {
+          "bottom_y": 31,
+          "height": 21,
+          "label": "straight_sign",
+          "score": 0.8504514694213867,
+          "type": 1,
+          "width": 17,
+          "x": 62,
+          "y": 10
+        },
+        {
+          "bottom_y": 130,
+          "height": 25,
+          "label": "crosswalk",
+          "score": 0.7953976392745972,
+          "type": 13,
+          "width": 135,
+          "x": 78,
+          "y": 105
+        }
+      ]
+    },
+    {
+      "time_s": 1.524260261,
+      "sequence": 6,
+      "detection_age_ms": 268,
+      "objects": [
+        {
+          "bottom_y": 107,
+          "height": 46,
+          "label": "straight_sign",
+          "score": 0.9717250466346741,
+          "type": 1,
+          "width": 52,
+          "x": 234,
+          "y": 61
+        },
+        {
+          "bottom_y": 32,
+          "height": 21,
+          "label": "straight_sign",
+          "score": 0.7376111745834351,
+          "type": 1,
+          "width": 17,
+          "x": 67,
+          "y": 11
+        },
+        {
+          "bottom_y": 139,
+          "height": 29,
+          "label": "crosswalk",
+          "score": 0.8088867664337158,
+          "type": 13,
+          "width": 148,
+          "x": 75,
+          "y": 110
+        }
+      ]
+    },
+    {
+      "time_s": 1.687976251,
+      "sequence": 7,
+      "detection_age_ms": 200,
+      "objects": [
+        {
+          "bottom_y": 124,
+          "height": 51,
+          "label": "straight_sign",
+          "score": 0.9405947923660278,
+          "type": 1,
+          "width": 59,
+          "x": 251,
+          "y": 73
+        },
+        {
+          "bottom_y": 34,
+          "height": 22,
+          "label": "straight_sign",
+          "score": 0.7004826068878174,
+          "type": 1,
+          "width": 17,
+          "x": 71,
+          "y": 12
+        },
+        {
+          "bottom_y": 157,
+          "height": 34,
+          "label": "crosswalk",
+          "score": 0.7883814573287964,
+          "type": 13,
+          "width": 174,
+          "x": 65,
+          "y": 123
+        }
+      ]
+    },
+    {
+      "time_s": 1.887969221,
+      "sequence": 8,
+      "detection_age_ms": 264,
+      "objects": [
+        {
+          "bottom_y": 139,
+          "height": 55,
+          "label": "straight_sign",
+          "score": 0.9200574159622192,
+          "type": 1,
+          "width": 56,
+          "x": 264,
+          "y": 84
+        },
+        {
+          "bottom_y": 35,
+          "height": 21,
+          "label": "straight_sign",
+          "score": 0.8236287832260132,
+          "type": 1,
+          "width": 18,
+          "x": 72,
+          "y": 14
+        },
+        {
+          "bottom_y": 175,
+          "height": 41,
+          "label": "crosswalk",
+          "score": 0.8550403118133545,
+          "type": 13,
+          "width": 191,
+          "x": 55,
+          "y": 134
+        }
+      ]
+    },
+    {
+      "time_s": 2.087748694,
+      "sequence": 9,
+      "detection_age_ms": 264,
+      "objects": [
+        {
+          "bottom_y": 172,
+          "height": 65,
+          "label": "straight_sign",
+          "score": 0.9515876770019531,
+          "type": 1,
+          "width": 29,
+          "x": 291,
+          "y": 107
+        },
+        {
+          "bottom_y": 37,
+          "height": 23,
+          "label": "straight_sign",
+          "score": 0.807603657245636,
+          "type": 1,
+          "width": 19,
+          "x": 71,
+          "y": 14
+        },
+        {
+          "bottom_y": 214,
+          "height": 51,
+          "label": "crosswalk",
+          "score": 0.8396641612052917,
+          "type": 13,
+          "width": 213,
+          "x": 53,
+          "y": 163
+        }
+      ]
+    },
+    {
+      "time_s": 2.255962994,
+      "sequence": 10,
+      "detection_age_ms": 232,
+      "objects": [
+        {
+          "bottom_y": 42,
+          "height": 24,
+          "label": "straight_sign",
+          "score": 0.7627698183059692,
+          "type": 1,
+          "width": 20,
+          "x": 64,
+          "y": 18
+        },
+        {
+          "bottom_y": 240,
+          "height": 39,
+          "label": "crosswalk",
+          "score": 0.7477595210075378,
+          "type": 13,
+          "width": 210,
+          "x": 51,
+          "y": 201
+        }
+      ]
+    },
+    {
+      "time_s": 2.419893064,
+      "sequence": 11,
+      "detection_age_ms": 200,
+      "objects": [
+        {
+          "bottom_y": 48,
+          "height": 26,
+          "label": "straight_sign",
+          "score": 0.825212836265564,
+          "type": 1,
+          "width": 23,
+          "x": 52,
+          "y": 22
+        }
+      ]
+    },
+    {
+      "time_s": 2.61983091,
+      "sequence": 12,
+      "detection_age_ms": 264,
+      "objects": [
+        {
+          "bottom_y": 53,
+          "height": 27,
+          "label": "straight_sign",
+          "score": 0.7597898244857788,
+          "type": 1,
+          "width": 26,
+          "x": 40,
+          "y": 26
+        }
+      ]
+    },
+    {
+      "time_s": 2.819779548,
+      "sequence": 13,
+      "detection_age_ms": 264,
+      "objects": [
+        {
+          "bottom_y": 62,
+          "height": 31,
+          "label": "straight_sign",
+          "score": 0.9163815975189209,
+          "type": 1,
+          "width": 31,
+          "x": 20,
+          "y": 31
+        }
+      ]
+    },
+    {
+      "time_s": 2.955710602,
+      "sequence": 14,
+      "detection_age_ms": 200,
+      "objects": [
+        {
+          "bottom_y": 71,
+          "height": 35,
+          "label": "straight_sign",
+          "score": 0.9492102265357971,
+          "type": 1,
+          "width": 34,
+          "x": 19,
+          "y": 36
+        }
+      ]
+    },
+    {
+      "time_s": 3.18769428,
+      "sequence": 15,
+      "detection_age_ms": 268,
+      "objects": [
+        {
+          "bottom_y": 83,
+          "height": 39,
+          "label": "straight_sign",
+          "score": 0.9267844557762146,
+          "type": 1,
+          "width": 41,
+          "x": 0,
+          "y": 44
+        }
+      ]
+    },
+    {
+      "time_s": 3.326330504,
+      "sequence": 16,
+      "detection_age_ms": 208,
+      "objects": [
+        {
+          "bottom_y": 93,
+          "height": 42,
+          "label": "straight_sign",
+          "score": 0.9355806112289429,
+          "type": 1,
+          "width": 40,
+          "x": 39,
+          "y": 51
+        }
+      ]
+    },
+    {
+      "time_s": 3.519791109,
+      "sequence": 17,
+      "detection_age_ms": 261,
+      "objects": [
+        {
+          "bottom_y": 106,
+          "height": 48,
+          "label": "straight_sign",
+          "score": 0.8939535021781921,
+          "type": 1,
+          "width": 52,
+          "x": 75,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "time_s": 3.687747288,
+      "sequence": 18,
+      "detection_age_ms": 229,
+      "objects": [
+        {
+          "bottom_y": 131,
+          "height": 55,
+          "label": "straight_sign",
+          "score": 0.8845361471176147,
+          "type": 1,
+          "width": 61,
+          "x": 137,
+          "y": 76
+        }
+      ]
+    },
+    {
+      "time_s": 3.887705259,
+      "sequence": 19,
+      "detection_age_ms": 236,
+      "objects": [
+        {
+          "bottom_y": 44,
+          "height": 22,
+          "label": "parking_sign",
+          "score": 0.5873103737831116,
+          "type": 0,
+          "width": 19,
+          "x": 42,
+          "y": 22
+        }
+      ]
+    },
+    {
+      "time_s": 4.083830784,
+      "sequence": 20,
+      "detection_age_ms": 232,
+      "objects": [
+        {
+          "bottom_y": 46,
+          "height": 25,
+          "label": "parking_sign",
+          "score": 0.7066032290458679,
+          "type": 0,
+          "width": 19,
+          "x": 114,
+          "y": 21
+        }
+      ]
+    },
+    {
+      "time_s": 4.283778839,
+      "sequence": 21,
+      "detection_age_ms": 232,
+      "objects": [
+        {
+          "bottom_y": 53,
+          "height": 28,
+          "label": "parking_sign",
+          "score": 0.7676776051521301,
+          "type": 0,
+          "width": 25,
+          "x": 176,
+          "y": 25
+        }
+      ]
+    },
+    {
+      "time_s": 4.419670518,
+      "sequence": 22,
+      "detection_age_ms": 200,
+      "objects": [
+        {
+          "bottom_y": 62,
+          "height": 32,
+          "label": "parking_sign",
+          "score": 0.9572192430496216,
+          "type": 0,
+          "width": 30,
+          "x": 197,
+          "y": 30
+        }
+      ]
+    },
+    {
+      "time_s": 4.619713071,
+      "sequence": 23,
+      "detection_age_ms": 236,
+      "objects": [
+        {
+          "bottom_y": 65,
+          "height": 36,
+          "label": "parking_sign",
+          "score": 0.9544729590415955,
+          "type": 0,
+          "width": 34,
+          "x": 208,
+          "y": 29
+        }
+      ]
+    },
+    {
+      "time_s": 4.819697,
+      "sequence": 24,
+      "detection_age_ms": 236,
+      "objects": [
+        {
+          "bottom_y": 91,
+          "height": 40,
+          "label": "parking_sign",
+          "score": 0.8795337677001953,
+          "type": 0,
+          "width": 41,
+          "x": 251,
+          "y": 51
+        }
+      ]
+    },
+    {
+      "time_s": 4.983807025,
+      "sequence": 25,
+      "detection_age_ms": 200,
+      "objects": [
+        {
+          "bottom_y": 115,
+          "height": 49,
+          "label": "parking_sign",
+          "score": 0.9789458513259888,
+          "type": 0,
+          "width": 28,
+          "x": 292,
+          "y": 66
+        }
+      ]
+    }
+  ]
+}

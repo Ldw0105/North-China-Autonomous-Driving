@@ -1,0 +1,274 @@
+{
+  "CATERING_STOP_TIMESTAMP": 25,
+  "CHARGING_GOIN_AIM_SPEED": 8,
+  "CHARGING_LEFT_FIRST_GOIN_TIME": 16,
+  "CHARGING_LEFT_FIRST_OUT_TIME_ADD": 20,
+  "CHARGING_LEFT_SECOND_GOIN_TIME": 16,
+  "CHARGING_LEFT_SECOND_OUT_TIME_ADD": 20,
+  "CHARGING_RIGHT_FIRST_GOIN_TIME": 12,
+  "CHARGING_RIGHT_FIRST_OUT_TIME_ADD": 20,
+  "CHARGING_RIGHT_SECOND_GOIN_TIME": 15,
+  "CHARGING_RIGHT_SECOND_OUT_TIME_ADD": 20,
+  "LAYBY_AIM_SPEED": 8,
+  "LAYBY_PARKING_TIMER": 50,
+  "LAYBY_SHIFT_LEFT": 25,
+  "LAYBY_SHIFT_RIGHT": 25,
+  "OBSTACLE_width_block": 35,
+  "OBSTACLE_width_conical": 40,
+  "OBSTACLE_width_pedestrian": 40,
+  "STOP_EXPECT_Y": 160,
+  "aim_angle_d_order": [
+    0.85
+  ],
+  "aim_angle_p_order": [
+    1.1
+  ],
+  "aim_dis_n_order": [
+    0.3
+  ],
+  "aim_distance_far": 0.6,
+  "aim_distance_near": 0.3,
+  "aim_distance_ring": 0.5,
+  "block_aim_speed": 8,
+  "block_d": 0.5,
+  "block_p": 0.9,
+  "brightness": 0.6,
+  "camera": {
+    "auto_exposure": true,
+    "device": "auto",
+    "fps": 120,
+    "buffers": 2,
+    "height": 480,
+    "rotate180": false,
+    "width": 640
+  },
+  "control": {
+    "output_hz": 50,
+    "steering_reference_fps": 15
+  },
+  "competition": {
+    "alignment": {
+      "acquire_servo_delta": 150,
+      "completion_servo_delta": 30,
+      "handover_grace_ms": 100,
+      "min_lane_width_px": 70,
+      "retain_servo_delta": 250,
+      "straight_servo_delta": 250,
+      "turn_confirm_frames": 3,
+      "turn_seen_delta": 150
+    },
+    "branch": {
+      "max_servo_offset": 860,
+      "steering_gain": 1.0
+    },
+    "branch_turn_ms": 900,
+    "confidence": 0.25,
+    "confirm_detections": 3,
+    "construction_side": "left",
+    "course": {
+      "crosswalk_layout": "single_start_finish",
+      "min_lap_distance_m": 0.0
+    },
+    "crosswalk_pass_y": 190,
+    "crosswalk_rearm_ms": 5000,
+    "curve_preview": {
+      "enabled": true,
+      "lookahead_m": 0.8500000238418579,
+      "max_lead_deg": 12.0,
+      "pwm_percent": 13.0,
+      "slow_hold_ms": 300,
+      "weight": 0.800000011920929
+    },
+    "detection_timeout_ms": 1000,
+    "enabled": true,
+    "gate": {
+      "enabled": false
+    },
+    "laps": 2,
+    "obstacle_margin_px": 12,
+    "obstacle_pwm_percent": 8.0,
+    "obstacle_steering_gain": 4.0,
+    "obstacle_trigger_y": 110,
+    "parking": {
+      "align_ms": 300,
+      "bay_side": "right",
+      "bay_straight_ms": 700,
+      "bay_turn_ms": 850,
+      "calibrated": false,
+      "distance_control": {
+        "align_m": 0.0,
+        "arrival_tolerance_m": 0.005,
+        "bay_straight_m": 0.0,
+        "bay_turn_m": 0.0,
+        "direction_tolerance_m": 0.01,
+        "enabled": false,
+        "exit_turn_m": 0.0,
+        "feedback_timeout_ms": 150,
+        "phase_timeout_ms": 6000,
+        "reverse_straight_m": 0.0,
+        "reverse_turn_m": 0.0,
+        "settle_speed_mps": 0.029999999329447746
+      },
+      "entrance_approach_sign_y": 60,
+      "entrance_branch_trigger_y": 100,
+      "entrance_confirm_frames": 5,
+      "entrance_geometry_confirm_frames": 3,
+      "entrance_handover_ms": 350,
+      "entrance_pwm_percent": 12.0,
+      "entrance_servo_offset": 860,
+      "entrance_servo_slew_per_second": 6000,
+      "entrance_side": "left",
+      "entrance_steering_gain": 1.2999999523162842,
+      "entrance_timeout_ms": 3000,
+      "entrance_turn_ms": 1000,
+      "exit_min_ms": 1000,
+      "exit_side": "left",
+      "exit_timeout_ms": 12000,
+      "exit_turn_ms": 850,
+      "hold_ms": 2000,
+      "pwm_percent": 16.0,
+      "rearm_ms": 8000,
+      "reverse_pwm_percent": 16.0,
+      "seek_bay_min_ms": 600,
+      "seek_bay_timeout_ms": 12000,
+      "servo_offset": 500
+    },
+    "sign_trigger_y": 115,
+    "speed_limit_pwm_percent": 8.0,
+    "startup_timeout_ms": 5000,
+    "vehicle_clearance": {
+      "enabled": false,
+      "length_m": 0.0,
+      "margin_m": 0.0,
+      "reference_from_rear_m": -1.0,
+      "width_m": 0.0
+    },
+    "vehicle_half_width_px": 22,
+    "vision": {
+      "bay": {
+        "divider_max_abs_slope": 1.5,
+        "divider_min_abs_slope": 0.05,
+        "divider_min_dx_px": 40,
+        "divider_spacing_max_px": 130,
+        "divider_spacing_min_px": 25,
+        "minimum_y": 80,
+        "near_min_y": 145,
+        "outer_max_dx_dy": 0.7,
+        "outer_min_dy_px": 60,
+        "parallel_tolerance": 0.2,
+        "sample_x": 230,
+        "side_min_x": 180
+      },
+      "branch": {
+        "contrast_min": 35,
+        "island_min_area_px": 80,
+        "island_min_height_px": 1,
+        "island_min_width_px": 1,
+        "port_max_top_y": 185,
+        "port_min_height_px": 14
+      },
+      "contrast_min": 35,
+      "edges": {
+        "canny_high": 150,
+        "canny_low": 50,
+        "hough_max_gap_px": 12,
+        "hough_min_length_px": 40,
+        "hough_votes": 25
+      },
+      "exit": {
+        "minimum_boundary_points": 60,
+        "missing_boundary_ratio": 0.5
+      },
+      "minimum_lane_width_px": 50,
+      "near_row": 170
+    }
+  },
+  "cone_aim_speed": 8,
+  "cone_d": 0.5,
+  "cone_p": 0.9,
+  "curve_d": 0.8,
+  "curve_p": 1.2,
+  "debug": false,
+  "detector": {
+    "backend": "onnxruntime_cpu",
+    "nms_iou": 0.45,
+    "threads": 2
+  },
+  "elem_order": [
+    -1
+  ],
+  "enAI": true,
+  "en_AI_show": false,
+  "en_show": false,
+  "exposure": 0.0215,
+  "jsonPth": "../param/config_competition_2026.json",
+  "model": "../model/yolo11n/best.onnx",
+  "motion": {
+    "algorithm_unit_to_mps": 0.019999999552965164,
+    "calibrated": false,
+    "encoder_counts_per_meter": 0.0,
+    "encoder_sign": 1,
+    "feedback_timeout_ms": 150,
+    "feedforward": 40.0,
+    "ki": 10.0,
+    "kp": 20.0,
+    "max_pwm_percent": 20.0,
+    "max_speed_mps": 0.44999998807907104,
+    "mode": "pwm_percent"
+  },
+  "obstacle_order_index": [
+    0
+  ],
+  "pe_d": 0.5,
+  "pe_p": 0.9,
+  "record": [
+    {
+      "calibration": "counts/m, encoder sign, parking distances and vehicle geometry require measurement; unmeasured feedback modes remain disabled",
+      "course": "2026 single start/finish crosswalk; current vehicle algorithm baseline",
+      "gate": "Interface reserved, disabled; implement algorithm when equipment is ready",
+      "hardware": "Confirmed: encoder A P33.7/B P33.6; motor PWM P02.8 1kHz, DIR P11.3; servo P33.9 50Hz; common ground"
+    }
+  ],
+  "ring_d": 1.5,
+  "ring_entering_p_k": -0.0012,
+  "ring_p_k": -0.0012,
+  "rowCutBottom": 170,
+  "rowCutUp": 20,
+  "safety": {
+    "frame_timeout_ms": 150
+  },
+  "saveImg": false,
+  "schema_version": 1,
+  "score": 0.25,
+  "serial": {
+    "baudrate": 115200,
+    "device": "auto",
+    "motion_enabled": false,
+    "motor_reverse": true,
+    "receive_pitch": false,
+    "servo_max": 910,
+    "servo_mid": 830,
+    "servo_min": 750,
+    "servo_reverse": false,
+    "speed_limit_percent": 70,
+    "speed_scale": 1.0,
+    "speed_units": "pwm_percent"
+  },
+  "speedBridge": 8,
+  "speedCross": 8,
+  "speedDown": 8,
+  "speedHigh": 19,
+  "speedLow": 19,
+  "speedRing": 8,
+  "speed_order": [
+    16
+  ],
+  "steering_d": 3,
+  "steering_p": 1.1,
+  "temprature": 4000,
+  "track_dark_surface": true,
+  "track_prefer_right": false,
+  "ttyUsb": 1,
+  "video": "/home/edgeboard/ACCM2025/cross.mp4",
+  "wifi_start": 1
+}

@@ -1,0 +1,16 @@
+/image/
+/Makefile
+
+# Archive the competition model; keep unrelated training artifacts local.
+/model/*
+!/model/yolo11n/
+/model/yolo11n/*
+!/model/yolo11n/README.md
+!/model/yolo11n/label_list.txt
+!/model/yolo11n/model_info.json
+!/model/yolo11n/best.onnx
+
+# Previous upstream presentation material remains available locally.
+/docs/runaccm2025-local-notes.md
+/docs/runaccm2025-pipeline.html
+/docs/runaccm2025-pipeline.architecture.json
